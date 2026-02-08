@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Project Revised</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white text-gray-800 font-serif antialiased">
+
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 py-6">
+
+<!--Header-->
+        <header class="bg-gray-100 rounded-md overflow-hidden">
+
+            <div class="flex items-center justify-between px-4 py-4 md:block relative">
+
+                <h1 class="text-xl sm:text-2xl md:text-4xl font-bold text-center w-full">
+                    Mathematics Blog
+                </h1>
+
+                <button onclick="toggleMenu()" aria-label="Toggle Menu" class="md:hidden text-2xl absolute right-6">
+                    ☰
+                </button>
+
+            </div>
+
+            <div class="h-px bg-gray-300">
+
+            </div>
+
+            <nav class="hidden md:flex flex-wrap justify-center gap-6 py-3 text-sm" aria-label="Main Navigation">
+                <a href="#" class="hover:underline active:opacity-60">General Mathematics</a>
+                <a href="#" class="hover:underline active:opacity-60">Competition Mathematics</a>
+                <a href="#" class="hover:underline active:opacity-60">Algebra</a>
+                <a href="#" class="hover:underline active:opacity-60">Geometry</a>
+                <a href="#" class="hover:underline active:opacity-60">Calculus</a>
+                <a href="#" class="hover:underline active:opacity-60">Probability</a>
+                <a href="#" class="hover:underline active:opacity-60">Statistics</a>
+                <a href="#" class="hover:underline active:opacity-60">Number Theory</a>
+                <a href="#" class="hover:underline active:opacity-60">Combinatorics</a>
+                <a href="#" class="hover:underline active:opacity-60">Others</a>
+            </nav>
+
+            <!-- Mobile Nav -->
+            <nav id="mobileMenu" class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 flex flex-col gap-3 px-6 text-sm bg-gray-50">
+                <a href="#" class="hover:underline active:opacity-60">General Mathematics</a>
+                <a href="#" class="hover:underline active:opacity-60">Competition Mathematics</a>
+                <a href="#" class="hover:underline active:opacity-60">Algebra</a>
+                <a href="#" class="hover:underline active:opacity-60">Geometry</a>
+                <a href="#" class="hover:underline active:opacity-60">Calculus</a>
+                <a href="#" class="hover:underline active:opacity-60">Probability</a>
+                <a href="#" class="hover:underline active:opacity-60">Statistics</a>
+                <a href="#" class="hover:underline active:opacity-60">Number Theory</a>
+                <a href="#" class="hover:underline active:opacity-60">Combinatorics</a>
+                <a href="#" class="hover:underline active:opacity-60">Others</a>
+            </nav>
+
+        </header>
+
+<!--Hero-->
+        <section class="bg-gray-700 text-white mt-6 rounded-md px-4 sm:px-6 md:px-8 py-8 md:py-14">
+
+            <h2 class="text-xl sm:text-2xl md:text-4xl font-semibold mb-4 leading-tight">
+                Welcome to the Mathematics Blog
+            </h2>
+
+            <p class="max-w-2xl mb-3 leading-relaxed">
+                This blog is a collection of blogs on various mathematical topics. Individuals can find the topics they are interested in by clicking the links in the navigation bar, as shown above.
+            </p>
+
+            <p class="max-w-2xl mb-4 leading-relaxed">
+                Under each topic, users would be able to find other people's ideas or questions relating to the topic. 
+            </p>
+
+            <a href="#" class="font-bold text-gray-200 hover:text-white transition">
+                Continue Reading...
+            </a>
+
+        </section>
+
+<!--Major Posts-->
+        <section class="grid md:grid-cols-2 gap-6 mt-10">
+
+<!--Card 1-->
+            <div class="border rounded-md p-5 bg-white shadow-sm md:hover:shadow-lg md:hover:-translate-y-1 transition overflow-hidden">
+                
+                <img src="https://www.math.columbia.edu/~woit/wordpress/wp-content/uploads/2021/04/twistor1.gif" alt="Langlands" class="w-full h-48 object-contain bg-gray-100 rounded-md mb-4 md:hover:scale-105 transition">
+            
+                <h3 class="text-xl font-semibold mb-1">
+                    Geometrical Langlands Conjecture 
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    July 19th, 2024
+                </p>
+
+                <p class="mt-3 leading-relaxed">
+                    The Major breakthrough for Langlands problem has been made after around 50 years and 800 papers of work.
+                </p>
+                
+                <a href="#" class="block mt-3 font-bold hover:underline">
+                    Continue Reading...
+                </a>
+
+            </div>
+
+<!--Card 2-->
+            <div class="border rounded-md p-5 bg-white shadow-sm md:hover:shadow-lg md:hover:-translate-y-1 transition duration-200 overflow-hidden">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZXVzTJ3cQm0klhTIur6umW7FR5AvccjeYA&s" alt="Leonard Euler" class="w-full h-48 object-contain bg-gray-100 rounded-md mb-4 md:hover:scale-105 transition">
+
+                <h3 class="text-xl font-semibold mb-1">
+                    Who is Leonard Euler?
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    February 1st, 2026
+                </p>
+
+                <p class="mt-3 leading-relaxed">
+                    Leonard Euler is one of the most influential mathematicians in history. He made significant contributions to various fields of mathematics, including number theory, calculus, and geometry.
+                </p>
+
+                <a href="#" class="block mt-3 font-bold hover:underline">
+                    Continue Reading...
+                </a>
+
+            </div>
+
+        </section>
+
+<!--Blog Layout-->
+        <section class="grid lg:grid-cols-4 gap-10 mt-12">
+
+<!--Article-->
+            <article class="lg:col-span-3 space-y-4 max-w-3xl">
+
+                <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold">
+                    Sample Blog Post 
+                </h1>
+
+                <p class="text-gray-500">
+                    January 1st, 2026 by
+                    <a href="#" class="text-blue-600 hover:underline">Shelton and Peter</a>
+                </p>
+
+                <p class="leading-relaxed">
+                    This blog post shows a few different types of content that's supported and styled with Bootstrap. Basic typography, images, and code are all supported.
+                </p>
+
+                <hr class="my-6">
+
+                <p class="leading-relaxed">
+                    Mathematicians had been exploring the vast field of
+                    <a href="#" class="text-blue-600 hover:underline">mathematics</a>
+                    for over 500 years across various subjects, including Algebra, Geometry, Number Theory, Probability, and Calculus. Throughout the research process, numerous fundamental theorems and definitions have been introduced.
+                </p>
+
+                <p class="leading-relaxed">
+                    However, the mathematics consisted of many unsolved conjectures and problems that were believed to be true. Yet, no one had managed to propose a definite proof or disprove for such questions. 
+                    <strong>The Collatz Conjecture, or the 3n+1 problem</strong>
+                    will be investigated in this paper.
+                </p>
+
+                <h2 class="text-2xl font-semibold pt-4">
+                    Heading
+                </h2>
+
+                <p class="leading-relaxed">
+                    The Collatz Conjecture has been infamous in the field of number theory due to its unexpected, and sometimes almost erratic, complexity. It was a topic that perfectly demonstrated the limitations of current mathematical methods, as every known standard tool in number theory had failed to come to an accepted proof.
+                </p>
+
+                <h3 class="text-xl font-semibold pt-2">
+                    Sub-Heading
+                </h3>
+
+                <p class="leading-relaxed">
+                    This problem could be seen as a symbol of the constrained and fragile understanding of unstructured behaviors in mathematics, even if it is only within the sets of positive integers. In fact, the 3n+1 problem was just one of the simple but “unkillable” conjectures to show the mathematical limits.
+                </p>
+
+            </article>
+
+<!--Side Bar-->
+            <aside class="space-y-6 lg:sticky lg:top-6 self-start">
+
+                <div class="bg-gray-100 p-5 rounded-md">
+
+                    <h3 class="font-semibold mb-2">
+                        About
+                    </h3>
+
+                    <p class="leading-relaxed">
+                        The Section below will be the Archives section. By clicking at each section, it will jump to the page consisting of the topic shown by its title.
+                    </p>
+
+                </div>
+
+                <div class="bg-gray-100 p-5 rounded-md">
+
+                    <h3 class="font-semibold mb-2">
+                        Archives
+                    </h3>
+
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-600 hover:underline">March 2025</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">February 2025</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">January 2025</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="bg-gray-100 p-5 rounded-md">
+
+                    <h3 class="font-semibold mb-2">
+                        Elsewhere
+                    </h3>
+
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-blue-600 hover:underline">GitHub</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Twitter</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Facebook</a></li>
+                    </ul>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </div>
+
+<!--Footer-->
+    <footer class="bg-gray-100 text-center mt-12 md:mt-16 py-6 text-sm text-gray-600">
+        © 2026 Mathematics Blog. All rights reserved.
+    </footer>
+    
+</body>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById("mobileMenu");
+    
+        if (menu.classList.contains("max-h-0")) {
+            menu.classList.remove("max-h-0", "opacity-0", "py-0");
+            menu.classList.add("max-h-96", "py-4");
+        } else {
+            menu.classList.add("max-h-0", "opacity-0", "py-0");
+            menu.classList.remove("max-h-96", "py-4");
+        }
+    }
+    </script>
+
+</html>
